@@ -1,0 +1,9 @@
+{
+  "short_name": "Trading Journal",
+  "name": "Trading Journal",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0c10",
+  "background_color": "#0a0c10"
+}
